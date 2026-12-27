@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Library</OutputType>
+        <TargetFramework>net9.0</TargetFramework>
+    </PropertyGroup>
+    <ItemGroup>
+      <PackageReference Include="NuGet.PackageManagement" Version="7.9.0" />
+      <PackageReference Include="NugetPackageManagementNew" Version="1.0.0" />
+      <PackageReference Include="System.Data.SqlClient" Version="4.9.1" />
+    </ItemGroup>
+
+</Project>

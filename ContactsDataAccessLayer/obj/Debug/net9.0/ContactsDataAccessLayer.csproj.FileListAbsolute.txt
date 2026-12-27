@@ -1,0 +1,60 @@
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.AssemblyInfo.cs
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.deps.json
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.pdb
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\refint\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.pdb
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ref\ContactsDataAccessLayer.dll
+C:\Users\artar\Downloads\projectcrouse111\1\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.deps.json
+C:\Users\artar\Downloads\projectcrouse111\1\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.dll
+C:\Users\artar\Downloads\projectcrouse111\1\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.pdb
+C:\Users\artar\Downloads\projectcrouse111\1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\artar\Downloads\projectcrouse111\1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artar\Downloads\projectcrouse111\1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\artar\Downloads\projectcrouse111\1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.AssemblyInfo.cs
+C:\Users\artar\Downloads\projectcrouse111\1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\artar\Downloads\projectcrouse111\1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.dll
+C:\Users\artar\Downloads\projectcrouse111\1\ContactsDataAccessLayer\obj\Debug\net9.0\refint\ContactsDataAccessLayer.dll
+C:\Users\artar\Downloads\projectcrouse111\1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.pdb
+C:\Users\artar\Downloads\projectcrouse111\1\ContactsDataAccessLayer\obj\Debug\net9.0\ref\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.deps.json
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.pdb
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.AssemblyInfo.cs
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\ContactsDataAccessLayer\obj\Debug\net9.0\refint\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.pdb
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\ContactsDataAccessLayer\obj\Debug\net9.0\ref\ContactsDataAccessLayer.dll
+C:\Users\artar\Downloads\111\.run\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.deps.json
+C:\Users\artar\Downloads\111\.run\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.dll
+C:\Users\artar\Downloads\111\.run\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.pdb
+C:\Users\artar\Downloads\111\.run\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\artar\Downloads\111\.run\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artar\Downloads\111\.run\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\artar\Downloads\111\.run\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.AssemblyInfo.cs
+C:\Users\artar\Downloads\111\.run\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\artar\Downloads\111\.run\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.dll
+C:\Users\artar\Downloads\111\.run\ContactsDataAccessLayer\obj\Debug\net9.0\refint\ContactsDataAccessLayer.dll
+C:\Users\artar\Downloads\111\.run\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.pdb
+C:\Users\artar\Downloads\111\.run\ContactsDataAccessLayer\obj\Debug\net9.0\ref\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.deps.json
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\bin\Debug\net9.0\ContactsDataAccessLayer.pdb
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.AssemblyInfo.cs
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\refint\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.pdb
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ref\ContactsDataAccessLayer.dll

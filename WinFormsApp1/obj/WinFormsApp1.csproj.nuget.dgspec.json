@@ -1,0 +1,287 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\WinFormsApp1\\WinFormsApp1.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactBusinessLayer\\ContactBusinessLayer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactBusinessLayer\\ContactBusinessLayer.csproj",
+        "projectName": "ContactBusinessLayer",
+        "projectPath": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactBusinessLayer\\ContactBusinessLayer.csproj",
+        "packagesPath": "C:\\Users\\Mailer03\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactBusinessLayer\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Mailer03\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "framework": "net9.0",
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj": {
+                "projectPath": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "framework": "net9.0",
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\Mailer03\\.dotnet\\sdk\\9.0.320/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactsConsolApp\\ContactsConsolApp.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactsConsolApp\\ContactsConsolApp.csproj",
+        "projectName": "ContactsConsolApp",
+        "projectPath": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactsConsolApp\\ContactsConsolApp.csproj",
+        "packagesPath": "C:\\Users\\Mailer03\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactsConsolApp\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Mailer03\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "framework": "net9.0",
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactBusinessLayer\\ContactBusinessLayer.csproj": {
+                "projectPath": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactBusinessLayer\\ContactBusinessLayer.csproj"
+              },
+              "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj": {
+                "projectPath": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "framework": "net9.0",
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\Mailer03\\.dotnet\\sdk\\9.0.320/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj",
+        "projectName": "ContactsDataAccessLayer",
+        "projectPath": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj",
+        "packagesPath": "C:\\Users\\Mailer03\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactsDataAccessLayer\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Mailer03\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "framework": "net9.0",
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "framework": "net9.0",
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "NuGet.PackageManagement": {
+              "target": "Package",
+              "version": "[7.9.0, )"
+            },
+            "NugetPackageManagementNew": {
+              "target": "Package",
+              "version": "[1.0.0, )"
+            },
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.9.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\Mailer03\\.dotnet\\sdk\\9.0.320/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\WinFormsApp1\\WinFormsApp1.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\WinFormsApp1\\WinFormsApp1.csproj",
+        "projectName": "WinFormsApp1",
+        "projectPath": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\WinFormsApp1\\WinFormsApp1.csproj",
+        "packagesPath": "C:\\Users\\Mailer03\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\WinFormsApp1\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Mailer03\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0-windows"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0-windows": {
+            "framework": "net9.0-windows7.0",
+            "targetAlias": "net9.0-windows",
+            "projectReferences": {
+              "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactBusinessLayer\\ContactBusinessLayer.csproj": {
+                "projectPath": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactBusinessLayer\\ContactBusinessLayer.csproj"
+              },
+              "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactsConsolApp\\ContactsConsolApp.csproj": {
+                "projectPath": "C:\\Users\\Mailer03\\Downloads\\2\\WinFormsApp1\\ContactsConsolApp\\ContactsConsolApp.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0-windows": {
+          "framework": "net9.0-windows7.0",
+          "targetAlias": "net9.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\Mailer03\\.dotnet\\sdk\\9.0.320/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

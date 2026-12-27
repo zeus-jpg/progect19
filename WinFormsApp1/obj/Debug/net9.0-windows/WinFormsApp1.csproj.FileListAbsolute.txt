@@ -1,0 +1,340 @@
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.exe
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.deps.json
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.runtimeconfig.json
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.pdb
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfo.cs
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\refint\WinFormsApp1.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.pdb
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.genruntimeconfig.cache
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\ref\WinFormsApp1.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.Form1.resources
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.ForumManagePeoPle.resources
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\Microsoft.Web.XmlTransform.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\Newtonsoft.Json.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Commands.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Common.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Configuration.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Credentials.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.DependencyResolver.Core.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Frameworks.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.LibraryModel.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.PackageManagement.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Packaging.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.ProjectModel.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Protocol.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Resolver.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Versioning.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NugetPackageManagementNew.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\System.ComponentModel.Composition.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\System.Data.SqlClient.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\cs\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\de\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\es\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\fr\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\it\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ja\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ko\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\pl\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\pt-BR\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ru\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\tr\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\zh-Hans\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\zh-Hant\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactBusinessLayer.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactBusinessLayer.pdb
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsDataAccessLayer.pdb
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinForms.E4050A35.Up2Date
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.deps.json
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.runtimeconfig.json
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.exe
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.dll
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.pdb
+C:\Users\Mailer03\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AddNewPersone.resources
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.deps.json
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.runtimeconfig.json
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.exe
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.exe
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.deps.json
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.runtimeconfig.json
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.pdb
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\Microsoft.Web.XmlTransform.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\Newtonsoft.Json.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Commands.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Common.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Configuration.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Credentials.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.DependencyResolver.Core.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Frameworks.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.LibraryModel.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.PackageManagement.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Packaging.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.ProjectModel.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Protocol.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Resolver.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Versioning.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\NugetPackageManagementNew.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\System.ComponentModel.Composition.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\System.Data.SqlClient.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\cs\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\de\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\es\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\fr\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\it\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\ja\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\ko\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\pl\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\pt-BR\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\ru\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\tr\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\zh-Hans\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\zh-Hant\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\ContactBusinessLayer.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsDataAccessLayer.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\ContactBusinessLayer.pdb
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.pdb
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsDataAccessLayer.pdb
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.AssemblyReference.cache
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AddNewPersone.resources
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.Form1.resources
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.ForumManagePeoPle.resources
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfo.cs
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\WinForms.E4050A35.Up2Date
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\refint\WinFormsApp1.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.pdb
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.genruntimeconfig.cache
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\ref\WinFormsApp1.dll
+C:\Users\artar\Downloads\projectcrouse111\1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.loginUser.resources
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.deps.json
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.runtimeconfig.json
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.exe
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.exe
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.deps.json
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.runtimeconfig.json
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.pdb
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\Microsoft.Web.XmlTransform.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\Newtonsoft.Json.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Commands.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Common.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Configuration.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Credentials.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.DependencyResolver.Core.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Frameworks.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.LibraryModel.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.PackageManagement.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Packaging.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.ProjectModel.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Protocol.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Resolver.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Versioning.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\NugetPackageManagementNew.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\System.ComponentModel.Composition.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\System.Data.SqlClient.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\cs\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\de\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\es\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\fr\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\it\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\ja\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\ko\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\pl\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\pt-BR\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\ru\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\tr\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\zh-Hans\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\zh-Hant\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\ContactBusinessLayer.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\ContactBusinessLayer.pdb
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.pdb
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\bin\Debug\net9.0-windows\ContactsDataAccessLayer.pdb
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AddNewPersone.resources
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.Form1.resources
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.ForumManagePeoPle.resources
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.loginUser.resources
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfo.cs
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinForms.E4050A35.Up2Date
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\refint\WinFormsApp1.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.pdb
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.genruntimeconfig.cache
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\ref\WinFormsApp1.dll
+C:\Users\Mailer03\Downloads\New folder\New folder\ContactsDataAccessLayer\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.MangeUsers.resources
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.deps.json
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.runtimeconfig.json
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.exe
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.exe
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.deps.json
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.runtimeconfig.json
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.pdb
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\Microsoft.Web.XmlTransform.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\Newtonsoft.Json.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Commands.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Common.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Configuration.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Credentials.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.DependencyResolver.Core.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Frameworks.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.LibraryModel.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.PackageManagement.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Packaging.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.ProjectModel.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Protocol.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Resolver.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Versioning.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\NugetPackageManagementNew.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\System.ComponentModel.Composition.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\System.Data.SqlClient.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\cs\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\de\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\es\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\fr\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\it\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\ja\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\ko\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\pl\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\pt-BR\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\ru\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\tr\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\zh-Hans\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\zh-Hant\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\ContactBusinessLayer.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\ContactsDataAccessLayer.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\ContactBusinessLayer.pdb
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.pdb
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\bin\Debug\net9.0-windows\ContactsDataAccessLayer.pdb
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.AssemblyReference.cache
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AddNewPersone.resources
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.Form1.resources
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.ForumManagePeoPle.resources
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.loginUser.resources
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.MangeUsers.resources
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfo.cs
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinForms.E4050A35.Up2Date
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\refint\WinFormsApp1.dll
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.pdb
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.genruntimeconfig.cache
+C:\Users\artar\Downloads\111\.run\WinFormsApp1\obj\Debug\net9.0-windows\ref\WinFormsApp1.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.deps.json
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.runtimeconfig.json
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.exe
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.exe
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.deps.json
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.runtimeconfig.json
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.pdb
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\Microsoft.Web.XmlTransform.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\Newtonsoft.Json.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Commands.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Common.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Configuration.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Credentials.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.DependencyResolver.Core.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Frameworks.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.LibraryModel.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.PackageManagement.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Packaging.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.ProjectModel.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Protocol.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Resolver.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NuGet.Versioning.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\NugetPackageManagementNew.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\System.ComponentModel.Composition.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\System.Data.SqlClient.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\cs\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\de\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\es\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\fr\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\it\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ja\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ko\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\pl\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\pt-BR\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ru\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\tr\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\zh-Hans\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\zh-Hant\Microsoft.Web.XmlTransform.resources.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactBusinessLayer.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactBusinessLayer.pdb
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsConsolApp.pdb
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\ContactsDataAccessLayer.pdb
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AddNewPersone.resources
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.Form1.resources
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.ForumManagePeoPle.resources
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.loginUser.resources
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.MangeUsers.resources
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfo.cs
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinForms.E4050A35.Up2Date
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\refint\WinFormsApp1.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.pdb
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.genruntimeconfig.cache
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\ref\WinFormsApp1.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.PersonalInfo.PesonalINdo.resources
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.UserControl1.resources
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AddNewsUser.resources

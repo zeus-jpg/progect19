@@ -1,0 +1,43 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net9.0-windows</TargetFramework>
+        <Nullable>enable</Nullable>
+        <UseWindowsForms>true</UseWindowsForms>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Compile Update="ForumManagePeoPle.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="AddNewPersone.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="loginUser.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="MangeUsers.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="AddNewsUser.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="AddUserByPersones.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="PersonalInfo\PesonalInfo.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="PersonalInfo\UserControl1.cs">
+        <SubType>UserControl</SubType>
+      </Compile>
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\ContactBusinessLayer\ContactBusinessLayer.csproj" />
+      <ProjectReference Include="..\ContactsConsolApp\ContactsConsolApp.csproj" />
+    </ItemGroup>
+
+</Project>
