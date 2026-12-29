@@ -134,7 +134,21 @@ namespace ContactsDataAccessLayer
         {
             DataTable dt = new DataTable();
             SqlConnection connection=new SqlConnection(clsDataAccessSettings.ConnectionString);
-            string query = @"SELECT * FROM Persone";
+            string query = @"
+    SELECT Persone.PersoneID,
+           Persone.NationalNo,
+           Persone.FistName,
+           Persone.SecondName,
+           Persone.ThirdName,
+           Persone.LastName,
+           Persone.Gender,
+           Persone.DateOfBirth,
+           Countries.ContryName AS Nationality,
+           Persone.Phone,
+           Persone.Email
+    FROM Persone
+    INNER JOIN Countries
+        ON Persone.Nationality = Countries.CoutryId";
             SqlCommand command = new SqlCommand(query, connection);
             try
             {

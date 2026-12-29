@@ -73,3 +73,4 @@ C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactBusinessLayer\obj\Debug\net9.0
 C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactBusinessLayer\obj\Debug\net9.0\refint\ContactBusinessLayer.dll
 C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactBusinessLayer\obj\Debug\net9.0\ContactBusinessLayer.pdb
 C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactBusinessLayer\obj\Debug\net9.0\ref\ContactBusinessLayer.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactBusinessLayer\obj\Debug\net9.0\ContactBusinessLayer.sourcelink.json

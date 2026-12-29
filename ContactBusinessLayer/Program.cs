@@ -61,8 +61,8 @@ namespace ContactsBusinessLayer
             this.Gender = Gender;
             this.DateOfBirth = DateOfBirth;
             this.Nationality = Nationality;
-            this.Email = "";
-            this.Phone = "";
+            this.Email = Email;
+            this.Phone = Phone;
             this.ContryInfo = clsContry.Find(Nationality);
             Mode = enMode.Update;
 

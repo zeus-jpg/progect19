@@ -303,3 +303,4 @@ C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsConsolApp\obj\Debug\net9.0\re
 C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsConsolApp\obj\Debug\net9.0\ContactsConsolApp.pdb
 C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsConsolApp\obj\Debug\net9.0\ContactsConsolApp.genruntimeconfig.cache
 C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsConsolApp\obj\Debug\net9.0\ref\ContactsConsolApp.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsConsolApp\obj\Debug\net9.0\ContactsConsolApp.sourcelink.json

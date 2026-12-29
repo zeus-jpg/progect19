@@ -58,3 +58,4 @@ C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net
 C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\refint\ContactsDataAccessLayer.dll
 C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.pdb
 C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ref\ContactsDataAccessLayer.dll
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\ContactsDataAccessLayer\obj\Debug\net9.0\ContactsDataAccessLayer.sourcelink.json

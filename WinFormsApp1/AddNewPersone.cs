@@ -6,9 +6,25 @@ using ContactsDataAccessLayer;
 
 public partial class AddNewPersone : Form
 {
+    public enum enMode
+    {
+        AddNew = 0,
+        update = 1
+    };
+
+    private enMode Mode;
+    private int PersoneId=-1;
+    private clsContact _Contact;
     public AddNewPersone()
     {
         InitializeComponent();
+        Mode = enMode.AddNew;
+    }
+    public AddNewPersone(int Persone)
+    {
+        InitializeComponent();
+        Mode = enMode.update;
+        PersoneId = Persone;
     }
 
     private void SelectImage()
@@ -16,11 +32,11 @@ public partial class AddNewPersone : Form
      
         if (radioButton1.Checked)
         {
-            pictureBox1.ImageLocation = "C:\\Users\\Mailer03\\RiderProjects\\WinFormsApp1\\image\\icons8-account-male-48.png";
+            pictureBox1.Image = Properties.Resources.Male_48;
         }
         else if (radioButton2.Checked)
         {
-            pictureBox1.ImageLocation = "C:\\Users\\Mailer03\\RiderProjects\\WinFormsApp1\\image\\icons8-female-48.png";
+            pictureBox1.Image = Properties.Resources.Female_48;
         }
     }
     private void AddNewPersone_Load(object sender, EventArgs e)
@@ -62,9 +78,11 @@ public partial class AddNewPersone : Form
     {
         DataTable dtCountries = clsContry.GetAllContacts();
 
-        BoxContry.DataSource = dtCountries;
-        BoxContry.DisplayMember = "ContryName"; // What the user sees
-        BoxContry.ValueMember = "CoutryId";     // The hidden int ID behind each item
+        
+        foreach (DataRow  row in dtCountries.Rows)
+        {
+            BoxContry.Items.Add(row["ContryName"]);
+        }
     }
     private void ButSave_Click(object sender, EventArgs e)
     {
