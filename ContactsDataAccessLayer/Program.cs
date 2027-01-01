@@ -7,7 +7,7 @@ namespace ContactsDataAccessLayer
     public class clsContactDataAccess
     {
         public static bool GetContactInfoByID(int ID,ref string NationalNo, ref string FirstName, ref string SecondName, ref string ThirdName, ref string LastName,
-            ref string Gender,ref DateTime DateOfBirth,ref int Nationality, ref string Email, ref string Phone)
+            ref string Gender,ref DateTime DateOfBirth,ref int Nationality, ref string Email, ref string Phone, ref string ImagePath)
         {
             bool isFound = false;
 
@@ -40,7 +40,10 @@ namespace ContactsDataAccessLayer
                     Nationality = (int)reader["Nationality"];
                     Email = (string)reader["Email"];
                     Phone = (string)reader["Phone"];
-                    
+                    if (reader["ImagePath"] != DBNull.Value)
+                        ImagePath = (string)reader["ImagePath"];
+                    else
+                        ImagePath = "";
                     
 
 
@@ -70,7 +73,7 @@ namespace ContactsDataAccessLayer
         
         
         public static bool GetContactInfoByNationl(ref int ID,string NationalNo, ref string FirstName, ref string SecondName, ref string ThirdName, ref string LastName,
-            ref string Gender,ref DateTime DateOfBirth,ref int Nationality, ref string Email, ref string Phone)
+            ref string Gender,ref DateTime DateOfBirth,ref int Nationality, ref string Email, ref string Phone, ref string ImagePath)
         {
             bool isFound = false;
 
@@ -102,7 +105,10 @@ namespace ContactsDataAccessLayer
                     Nationality = (int)reader["Nationality"];
                     Email = (string)reader["Email"];
                     Phone = (string)reader["Phone"];
-                    
+                    if (reader["ImagePath"] != DBNull.Value)
+                        ImagePath = (string)reader["ImagePath"];
+                    else
+                        ImagePath = "";
                     
 
 
@@ -174,17 +180,17 @@ namespace ContactsDataAccessLayer
         }
         
         public static int AddNewPersone(string NationalNo,  string FistName,  string SecondName,  string ThirdName,  string LastName,
-             string Gender, DateTime DateOfBirth, int Nationality,  string Email,  string Phone)
+             string Gender, DateTime DateOfBirth, int Nationality,  string Email,  string Phone, string ImagePath)
         {
             //this function will return the new contact id if succeeded and -1 if not.
 
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
 
             string query = @"INSERT INTO Persone (NationalNo,FistName,SecondName,ThirdName,LastName,
-              Gender,DateOfBirth,Nationality,Email,Phone)
-                             VALUES (@NationalNo,@FistName,@SecondName,@ThirdName,@LastName,
-              @Gender,@DateOfBirth,@Nationality,@Email,@Phone);
-                             SELECT SCOPE_IDENTITY();";
+    Gender,DateOfBirth,Nationality,Email,Phone,ImagePath)
+    VALUES (@NationalNo,@FistName,@SecondName,@ThirdName,@LastName,
+    @Gender,@DateOfBirth,@Nationality,@Email,@Phone,@ImagePath);
+    SELECT SCOPE_IDENTITY();";
 
             SqlCommand command = new SqlCommand(query, connection);
             command.Parameters.AddWithValue("@NationalNo", NationalNo);
@@ -198,7 +204,10 @@ namespace ContactsDataAccessLayer
             command.Parameters.AddWithValue("@Email", Email);
             command.Parameters.AddWithValue("@Phone", Phone);
 
-  
+            if (!string.IsNullOrEmpty(ImagePath))
+                command.Parameters.AddWithValue("@ImagePath", ImagePath);
+            else
+                command.Parameters.AddWithValue("@ImagePath", DBNull.Value);
 
             try
             {
@@ -226,5 +235,70 @@ namespace ContactsDataAccessLayer
             return -1;
         }
 
+        
+        
+        
+        
+        public static bool _UpdatePersone(int ID,string NationalNo,  string FistName,  string SecondName,  string ThirdName,  string LastName,
+             string Gender, DateTime DateOfBirth, int Nationality,  string Email,  string Phone, string ImagePath)
+        {
+            //this function will return the new contact id if succeeded and -1 if not.
+            int rowsAffected = 0;
+            SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
+
+            string query = @"UPDATE Persone
+                     SET NationalNo = @NationalNo,
+                         FistName = @FistName,
+                         SecondName = @SecondName,
+                         ThirdName = @ThirdName,
+                         LastName = @LastName,
+                         Gender = @Gender,
+                         DateOfBirth = @DateOfBirth,
+                         Nationality = @Nationality,
+                         Email = @Email,
+                         Phone = @Phone,
+                         ImagePath = @ImagePath
+                     WHERE PersoneID = @PersoneID";
+            
+
+            SqlCommand command = new SqlCommand(query, connection);
+            command.Parameters.AddWithValue("@PersoneID", ID);
+            command.Parameters.AddWithValue("@NationalNo", NationalNo);
+            command.Parameters.AddWithValue("@FistName", FistName);
+            command.Parameters.AddWithValue("@SecondName", SecondName);
+            command.Parameters.AddWithValue("@ThirdName", ThirdName);
+            command.Parameters.AddWithValue("@LastName", LastName);
+            command.Parameters.AddWithValue("@Gender", Gender);
+            command.Parameters.AddWithValue("@DateOfBirth", DateOfBirth);
+            command.Parameters.AddWithValue("@Nationality", Nationality);
+            command.Parameters.AddWithValue("@Email", Email);
+            command.Parameters.AddWithValue("@Phone", Phone);
+
+            if (!string.IsNullOrEmpty(ImagePath))
+                command.Parameters.AddWithValue("@ImagePath", ImagePath);
+            else
+                command.Parameters.AddWithValue("@ImagePath", DBNull.Value);
+
+            try
+            {
+                connection.Open();
+
+                rowsAffected =command.ExecuteNonQuery();
+                connection.Close();
+
+    
+            }
+
+            catch (Exception ex)
+            {
+                Console.WriteLine("Error: " + ex.Message);
+               
+            }
+            finally
+            {
+                connection.Close();
+            }
+            return (rowsAffected > 0);
+        }
     }
 }

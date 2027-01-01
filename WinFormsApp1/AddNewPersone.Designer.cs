@@ -66,6 +66,8 @@ partial class AddNewPersone
         errorProvider1 = new System.Windows.Forms.ErrorProvider(components);
         colorDialog1 = new System.Windows.Forms.ColorDialog();
         BoxContry = new System.Windows.Forms.ComboBox();
+        openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
+        linkLabelRemove = new System.Windows.Forms.Label();
         ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
         ((System.ComponentModel.ISupportInitialize)errorProvider1).BeginInit();
         SuspendLayout();
@@ -327,6 +329,7 @@ partial class AddNewPersone
         pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
         pictureBox1.TabIndex = 27;
         pictureBox1.TabStop = false;
+        pictureBox1.Click += pictureBox1_Click;
         // 
         // label16
         // 
@@ -337,6 +340,7 @@ partial class AddNewPersone
         label16.Size = new System.Drawing.Size(118, 51);
         label16.TabIndex = 28;
         label16.Text = "Set Image";
+        label16.Click += label16_Click;
         // 
         // ButSave
         // 
@@ -380,11 +384,28 @@ partial class AddNewPersone
         BoxContry.Size = new System.Drawing.Size(137, 29);
         BoxContry.TabIndex = 32;
         // 
+        // openFileDialog1
+        // 
+        openFileDialog1.FileName = "openFileDialog1";
+        // 
+        // linkLabelRemove
+        // 
+        linkLabelRemove.BackColor = System.Drawing.Color.White;
+        linkLabelRemove.ForeColor = System.Drawing.SystemColors.MenuHighlight;
+        linkLabelRemove.Location = new System.Drawing.Point(784, 305);
+        linkLabelRemove.Name = "linkLabelRemove";
+        linkLabelRemove.Size = new System.Drawing.Size(82, 22);
+        linkLabelRemove.TabIndex = 33;
+        linkLabelRemove.Text = "Remove";
+        linkLabelRemove.Visible = false;
+        linkLabelRemove.Click += linkLabelRemove_Click;
+        // 
         // AddNewPersone
         // 
         AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
         BackColor = System.Drawing.Color.White;
         ClientSize = new System.Drawing.Size(934, 431);
+        Controls.Add(linkLabelRemove);
         Controls.Add(BoxContry);
         Controls.Add(ButClose);
         Controls.Add(ButSave);
@@ -426,6 +447,10 @@ partial class AddNewPersone
         ResumeLayout(false);
         PerformLayout();
     }
+
+    private System.Windows.Forms.Label linkLabelRemove;
+
+    private System.Windows.Forms.OpenFileDialog openFileDialog1;
 
     private System.Windows.Forms.ColorDialog colorDialog1;
     private System.Windows.Forms.ComboBox BoxContry;

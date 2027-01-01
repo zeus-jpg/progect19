@@ -340,3 +340,4 @@ C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows
 C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AddNewsUser.resources
 C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.sourcelink.json
 C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.Properties.Resources.resources
+C:\Users\Mailer03\Downloads\2\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.PersonalInfo.frmShowPersonInfo.resources

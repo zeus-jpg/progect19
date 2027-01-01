@@ -27,6 +27,8 @@ namespace ContactsBusinessLayer
         public int Nationality { set; get; }
         public string Email { set; get; }
         public string Phone { set; get; }
+        public string ImagePath { set; get; }
+        
         public clsContry ContryInfo;
 
 
@@ -44,12 +46,13 @@ namespace ContactsBusinessLayer
             this.Nationality =1 ;
             this.Email = "";
             this.Phone = "";
+            this.ImagePath = "";
             Mode = enMode.AddNew;
 
         }
 
         private clsContact(int ID,string NationalNo, string FirstName, string SecondName, string ThirdName, string LastName,
-            string Gender,DateTime DateOfBirth,int Nationality, string Email, string Phone)
+            string Gender,DateTime DateOfBirth,int Nationality, string Email, string Phone, string ImagePath)
 
         {
             this.ID = ID;
@@ -65,10 +68,12 @@ namespace ContactsBusinessLayer
             this.Phone = Phone;
             this.ContryInfo = clsContry.Find(Nationality);
             Mode = enMode.Update;
+            this.ImagePath = ImagePath;
 
         }
         public static clsContact Find(int ID)
         {
+            string ImagePath = "";
             string NationalNo = "", SecondName = "", ThirdName = "", Gender = "";
             int Nationality = 1;
                 
@@ -76,10 +81,10 @@ namespace ContactsBusinessLayer
             DateTime DateOfBirth=DateTime.Now;
 
             if (clsContactDataAccess.GetContactInfoByID(ID,ref NationalNo, ref FirstName, ref SecondName, ref ThirdName, ref LastName,
-                    ref Gender,ref DateOfBirth,ref Nationality, ref Email, ref Phone))
+                    ref Gender,ref DateOfBirth,ref Nationality, ref Email, ref Phone,ref  ImagePath))
 
                 return new clsContact( ID, NationalNo,  FirstName,  SecondName,  ThirdName,  LastName,
-                    Gender , DateOfBirth, Nationality,  Email,  Phone);
+                    Gender , DateOfBirth, Nationality,  Email,  Phone,ImagePath);
             else
                 return null;
 
@@ -87,6 +92,7 @@ namespace ContactsBusinessLayer
         
         public static clsContact FindByNationl(string Nationl)
         {
+            string ImagePath = "";
             int ID = 0;
             string NationalNo = "", SecondName = "", ThirdName = "", Gender = "";
                 int Nationality=1 ;
@@ -96,10 +102,10 @@ namespace ContactsBusinessLayer
             DateTime DateOfBirth=DateTime.Now;
 
             if (clsContactDataAccess.GetContactInfoByNationl(ref ID,Nationl, ref FirstName, ref SecondName, ref ThirdName, ref LastName,
-                    ref Gender,ref DateOfBirth,ref Nationality, ref Email, ref Phone))
+                    ref Gender,ref DateOfBirth,ref Nationality, ref Email, ref Phone,ref  ImagePath))
 
                 return new clsContact(  ID, NationalNo,  FirstName,  SecondName,  ThirdName,  LastName,
-                    Gender , DateOfBirth, Nationality,  Email,  Phone);
+                    Gender , DateOfBirth, Nationality,  Email,  Phone,ImagePath);
             else
                 return null;
 
@@ -112,12 +118,21 @@ namespace ContactsBusinessLayer
         
         private bool _AddNewPersone()
         {
-            //call DataAccess Layer 
+           
 
             this.ID= clsContactDataAccess.AddNewPersone(this.NationalNo, this.FirstName, this.SecondName, this.ThirdName, this.LastName,
-                this.Gender,this.DateOfBirth,this.Nationality,this.Email,this.Phone);
+                this.Gender,this.DateOfBirth,this.Nationality,this.Email,this.Phone, this.ImagePath);
            
             return (this.ID != -1);
+        }
+        private bool _UpdatePersone()
+        {
+           
+
+            return clsContactDataAccess._UpdatePersone(this.ID,this.NationalNo, this.FirstName, this.SecondName, this.ThirdName, this.LastName,
+                this.Gender,this.DateOfBirth,this.Nationality,this.Email,this.Phone, this.ImagePath);
+           
+            
         }
 
         public bool Save()
@@ -141,7 +156,7 @@ namespace ContactsBusinessLayer
                 case enMode.Update:
 
 
-                    return true;
+                    return _UpdatePersone();
             }
             return false;
         }

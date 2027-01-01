@@ -1,3 +1,5 @@
+using System.ComponentModel;
+
 namespace WinFormsApp1;
 using System;
 using System.Data;
@@ -109,5 +111,10 @@ public partial class MangeUsers : Form
         User1.FilterData(_selectedPersonId);
         User1.FilterDataUsers(_selectedUserId);
         frm.ShowDialog(this);
+    }
+
+    private void contextMenuStrip1_Opening(object sender, CancelEventArgs e)
+    {
+        throw new System.NotImplementedException();
     }
 }

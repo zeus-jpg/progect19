@@ -32,6 +32,7 @@ partial class UserControl1
     private void InitializeComponent()
     {
         groupBox2 = new System.Windows.Forms.GroupBox();
+        pictureBox1 = new System.Windows.Forms.PictureBox();
         label10 = new System.Windows.Forms.Label();
         label9 = new System.Windows.Forms.Label();
         label8 = new System.Windows.Forms.Label();
@@ -58,11 +59,13 @@ partial class UserControl1
         label1 = new System.Windows.Forms.Label();
         textBox1 = new System.Windows.Forms.TextBox();
         groupBox2.SuspendLayout();
+        ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
         groupBox1.SuspendLayout();
         SuspendLayout();
         // 
         // groupBox2
         // 
+        groupBox2.Controls.Add(pictureBox1);
         groupBox2.Controls.Add(label10);
         groupBox2.Controls.Add(label9);
         groupBox2.Controls.Add(label8);
@@ -87,6 +90,16 @@ partial class UserControl1
         groupBox2.TabIndex = 5;
         groupBox2.TabStop = false;
         groupBox2.Text = "Personal Information";
+        groupBox2.Enter += groupBox2_Enter;
+        // 
+        // pictureBox1
+        // 
+        pictureBox1.Location = new System.Drawing.Point(534, 56);
+        pictureBox1.Name = "pictureBox1";
+        pictureBox1.Size = new System.Drawing.Size(168, 112);
+        pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize;
+        pictureBox1.TabIndex = 18;
+        pictureBox1.TabStop = false;
         // 
         // label10
         // 
@@ -274,6 +287,7 @@ partial class UserControl1
         groupBox1.TabIndex = 6;
         groupBox1.TabStop = false;
         groupBox1.Text = "Login Formation";
+        groupBox1.Visible = false;
         groupBox1.Enter += groupBox1_Enter;
         // 
         // label12
@@ -344,10 +358,13 @@ partial class UserControl1
         Load += UserControl1_Load;
         groupBox2.ResumeLayout(false);
         groupBox2.PerformLayout();
+        ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
         groupBox1.ResumeLayout(false);
         groupBox1.PerformLayout();
         ResumeLayout(false);
     }
+
+    private System.Windows.Forms.PictureBox pictureBox1;
 
     private System.Windows.Forms.Label label12;
     private System.Windows.Forms.TextBox textBox12;

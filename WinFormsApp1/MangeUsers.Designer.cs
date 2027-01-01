@@ -136,6 +136,7 @@ partial class MangeUsers
         contextMenuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { showDetailsToolStripMenuItem, addNewUserToolStripMenuItem, editToolStripMenuItem, deleteToolStripMenuItem, changePasswordToolStripMenuItem, sendEmailToolStripMenuItem });
         contextMenuStrip1.Name = "contextMenuStrip1";
         contextMenuStrip1.Size = new System.Drawing.Size(181, 158);
+        contextMenuStrip1.Opening += contextMenuStrip1_Opening;
         // 
         // showDetailsToolStripMenuItem
         // 

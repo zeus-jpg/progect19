@@ -1,4 +1,5 @@
 using System.Data;
+using WinFormsApp1.PersonalInfo;
 
 namespace WinFormsApp1;
 using ContactsBusinessLayer;
@@ -92,5 +93,27 @@ public partial class ForumManagePeoPle : Form
     private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
     {
         throw new System.NotImplementedException();
+    }
+
+    private void showDetailsToolStripMenuItem_Click(object sender, EventArgs e)
+    {
+        int PersoneId = (int)dataGridView1.CurrentRow.Cells[0].Value;
+        frmShowPersonInfo frm = new frmShowPersonInfo(PersoneId);
+        frm.ShowDialog();
+    }
+
+    private void addNewPersonToolStripMenuItem_Click(object sender, EventArgs e)
+    {
+        AddNewPersone frm = new AddNewPersone();
+        frm.ShowDialog();
+        _RefreshContactsList();
+    }
+
+    private void editToolStripMenuItem_Click(object sender, EventArgs e)
+    {
+        int personeId = (int)dataGridView1.CurrentRow.Cells[0].Value;
+        AddNewPersone frm = new AddNewPersone(personeId);
+        frm.ShowDialog();
+        _RefreshContactsList();
     }
 }

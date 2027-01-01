@@ -1,12 +1,23 @@
 using System;
 using System.Data;
 using ContactsBusinessLayer;
-using System.Windows.Forms;
 
 namespace WinFormsApp1;
 
 public partial class UserControl1 : UserControl
 {
+    private clsContact _Contact;
+    private int _PersonID = -1;
+
+    public int PersonID
+    {
+        get { return _PersonID; }
+    }
+    
+    public clsContact SelectedPersonInfo
+    {
+        get { return _Contact; }
+    }
     public UserControl1()
     {
         InitializeComponent();
@@ -14,6 +25,47 @@ public partial class UserControl1 : UserControl
 
     DataTable dt;
     DataTable dtUser;
+
+    public void LoadPersonInfo(int personId)
+    {
+        _Contact = clsContact.Find(personId);
+        if (_Contact == null)
+        {
+            ResetPersonInfo();
+            MessageBox.Show("No Person with PersonID = " + personId);
+            return;
+        }
+
+        _FillPersonInfo();
+    }
+    public void ResetPersonInfo()
+    {
+        _PersonID = -1;
+        _Contact = null;
+        label2.Text = "[????]";
+        label3.Text = "[????]";
+        label4.Text = "[????]";
+        label5.Text = "[????]";
+        label6.Text = "[????]";
+        label7.Text = "[????]";
+        label8.Text = "[????]";
+        label9.Text = "[????]";
+        label10.Text = "[????]";
+    }
+    private void _FillPersonInfo()
+    {
+        _PersonID = _Contact!.ID;
+        label2.Text = _Contact.ID.ToString();
+        label3.Text = $"{_Contact.FirstName} {_Contact.LastName}".Trim();
+        label4.Text = _Contact.NationalNo;
+        label5.Text = _Contact.Gender;
+        label6.Text = _Contact.Email;
+        label7.Text = _Contact.ContryInfo?.ContryName ?? "";
+        label8.Text = _Contact.DateOfBirth.ToShortDateString();
+        label9.Text = _Contact.Phone;
+        label10.Text = _Contact.ContryInfo?.ContryName ?? "";
+        pictureBox1.ImageLocation = _Contact.ImagePath;
+    }
     public void _RefreshContactsList()
     {
         dt = clsContact.GetAllContacts();
@@ -87,7 +139,7 @@ public partial class UserControl1 : UserControl
 
     private void UserControl1_Load(object sender, EventArgs e)
     {
-        _RefreshContactsList();
+        
     }
 
     private void textBox5_TextChanged(object sender, EventArgs e)
@@ -96,11 +148,17 @@ public partial class UserControl1 : UserControl
 
     private void button2_Click(object sender, EventArgs e)
     {
-        throw new System.NotImplementedException();
     }
 
     private void groupBox1_Enter(object sender, EventArgs e)
     {
-        throw new System.NotImplementedException();
+       
     }
+
+    private void groupBox2_Enter(object sender, EventArgs e)
+    {
+        
+    }
+
+
 }
